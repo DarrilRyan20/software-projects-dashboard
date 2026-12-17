@@ -1,0 +1,24 @@
+# Local virtual environments
+venv/
+.venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Streamlit local config / credentials
+.streamlit/
+
+# Environment & log files
+.env
+*.log
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
