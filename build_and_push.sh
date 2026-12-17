@@ -1,10 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# ----------------------------------------------------------------------
 # Environment variables
-# ----------------------------------------------------------------------
-DOCKER_USER="4tech_cameroun"
+DOCKER_USER="ryandarril21"
 IMAGE_NAME="hca2026"
 VERSION_TAG="V1"
 
